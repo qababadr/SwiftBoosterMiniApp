@@ -1,0 +1,51 @@
+{
+  "originHash" : "621372a7edad0ac0c0e146b0f81a436465357a0979816157334fab5263b81156",
+  "pins" : [
+    {
+      "identity" : "dotlottie-ios",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/LottieFiles/dotlottie-ios.git",
+      "state" : {
+        "revision" : "62af90af05f47c0deb7a0211ab3e101361797b92",
+        "version" : "0.16.2"
+      }
+    },
+    {
+      "identity" : "swift-syntax",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/swiftlang/swift-syntax.git",
+      "state" : {
+        "revision" : "4799286537280063c85a32f09884cfbca301b1a1",
+        "version" : "602.0.0"
+      }
+    },
+    {
+      "identity" : "swiftbooster",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/qababadr/SwiftBooster.git",
+      "state" : {
+        "revision" : "4d18294061e8559467cefd433043e9ca539362fb",
+        "version" : "1.0.10"
+      }
+    },
+    {
+      "identity" : "swiftboosterui",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/qababadr/SwiftBoosterUI.git",
+      "state" : {
+        "branch" : "main",
+        "revision" : "6b8c3fca437bf6073bfca8d62ffe8a7a1a7bf43b"
+      }
+    },
+    {
+      "identity" : "swinject",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/Swinject/Swinject.git",
+      "state" : {
+        "revision" : "b685b549fe4d8ae265fc7a2f27d0789720425d69",
+        "version" : "2.10.0"
+      }
+    }
+  ],
+  "version" : 3
+}

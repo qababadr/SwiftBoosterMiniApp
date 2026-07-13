@@ -1,0 +1,674 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		C477480B30055699001FC96D /* CoreApp in Frameworks */ = {isa = PBXBuildFile; productRef = C477480A30055699001FC96D /* CoreApp */; };
+		C477480D30055699001FC96D /* CoreUI in Frameworks */ = {isa = PBXBuildFile; productRef = C477480C30055699001FC96D /* CoreUI */; };
+		C477480F30055699001FC96D /* VisitationFeature in Frameworks */ = {isa = PBXBuildFile; productRef = C477480E30055699001FC96D /* VisitationFeature */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		C45E8CBE2FEB11E900CBB7BA /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = C45E8CA82FEB11E700CBB7BA /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C45E8CAF2FEB11E800CBB7BA;
+			remoteInfo = SwiftBoosterMiniApp;
+		};
+		C45E8CC82FEB11E900CBB7BA /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = C45E8CA82FEB11E700CBB7BA /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = C45E8CAF2FEB11E800CBB7BA;
+			remoteInfo = SwiftBoosterMiniApp;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		C45E8CB02FEB11E800CBB7BA /* SwiftBoosterMiniApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = SwiftBoosterMiniApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C45E8CBD2FEB11E900CBB7BA /* SwiftBoosterMiniAppTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SwiftBoosterMiniAppTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		C45E8CC72FEB11E900CBB7BA /* SwiftBoosterMiniAppUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = SwiftBoosterMiniAppUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		C447BE0E300582DA00713D9A /* Exceptions for "SwiftBoosterMiniApp" folder in "SwiftBoosterMiniAppTests" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Main/Presentation/SplashScreen/LaunchScreen.storyboard,
+			);
+			target = C45E8CBC2FEB11E900CBB7BA /* SwiftBoosterMiniAppTests */;
+		};
+		C447BE0F300582DA00713D9A /* Exceptions for "SwiftBoosterMiniApp" folder in "SwiftBoosterMiniAppUITests" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Main/Presentation/SplashScreen/LaunchScreen.storyboard,
+			);
+			target = C45E8CC62FEB11E900CBB7BA /* SwiftBoosterMiniAppUITests */;
+		};
+		C45E8CDB2FEB128600CBB7BA /* Exceptions for "SwiftBoosterMiniApp" folder in "SwiftBoosterMiniApp" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				CoreApp,
+				CoreUI,
+				Info.plist,
+				VisitationFeature,
+			);
+			target = C45E8CAF2FEB11E800CBB7BA /* SwiftBoosterMiniApp */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		C45E8CB22FEB11E800CBB7BA /* SwiftBoosterMiniApp */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				C45E8CDB2FEB128600CBB7BA /* Exceptions for "SwiftBoosterMiniApp" folder in "SwiftBoosterMiniApp" target */,
+				C447BE0E300582DA00713D9A /* Exceptions for "SwiftBoosterMiniApp" folder in "SwiftBoosterMiniAppTests" target */,
+				C447BE0F300582DA00713D9A /* Exceptions for "SwiftBoosterMiniApp" folder in "SwiftBoosterMiniAppUITests" target */,
+			);
+			path = SwiftBoosterMiniApp;
+			sourceTree = "<group>";
+		};
+		C45E8CC02FEB11E900CBB7BA /* SwiftBoosterMiniAppTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = SwiftBoosterMiniAppTests;
+			sourceTree = "<group>";
+		};
+		C45E8CCA2FEB11E900CBB7BA /* SwiftBoosterMiniAppUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = SwiftBoosterMiniAppUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		C45E8CAD2FEB11E800CBB7BA /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C477480B30055699001FC96D /* CoreApp in Frameworks */,
+				C477480F30055699001FC96D /* VisitationFeature in Frameworks */,
+				C477480D30055699001FC96D /* CoreUI in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C45E8CBA2FEB11E900CBB7BA /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C45E8CC42FEB11E900CBB7BA /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		C45E8CA72FEB11E700CBB7BA = {
+			isa = PBXGroup;
+			children = (
+				C45E8CB22FEB11E800CBB7BA /* SwiftBoosterMiniApp */,
+				C45E8CC02FEB11E900CBB7BA /* SwiftBoosterMiniAppTests */,
+				C45E8CCA2FEB11E900CBB7BA /* SwiftBoosterMiniAppUITests */,
+				C477480930055699001FC96D /* Frameworks */,
+				C45E8CB12FEB11E800CBB7BA /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		C45E8CB12FEB11E800CBB7BA /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				C45E8CB02FEB11E800CBB7BA /* SwiftBoosterMiniApp.app */,
+				C45E8CBD2FEB11E900CBB7BA /* SwiftBoosterMiniAppTests.xctest */,
+				C45E8CC72FEB11E900CBB7BA /* SwiftBoosterMiniAppUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		C477480930055699001FC96D /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		C45E8CAF2FEB11E800CBB7BA /* SwiftBoosterMiniApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C45E8CD12FEB11E900CBB7BA /* Build configuration list for PBXNativeTarget "SwiftBoosterMiniApp" */;
+			buildPhases = (
+				C45E8CAC2FEB11E800CBB7BA /* Sources */,
+				C45E8CAD2FEB11E800CBB7BA /* Frameworks */,
+				C45E8CAE2FEB11E800CBB7BA /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				C45E8CB22FEB11E800CBB7BA /* SwiftBoosterMiniApp */,
+			);
+			name = SwiftBoosterMiniApp;
+			packageProductDependencies = (
+				C477480A30055699001FC96D /* CoreApp */,
+				C477480C30055699001FC96D /* CoreUI */,
+				C477480E30055699001FC96D /* VisitationFeature */,
+			);
+			productName = SwiftBoosterMiniApp;
+			productReference = C45E8CB02FEB11E800CBB7BA /* SwiftBoosterMiniApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+		C45E8CBC2FEB11E900CBB7BA /* SwiftBoosterMiniAppTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C45E8CD42FEB11E900CBB7BA /* Build configuration list for PBXNativeTarget "SwiftBoosterMiniAppTests" */;
+			buildPhases = (
+				C45E8CB92FEB11E900CBB7BA /* Sources */,
+				C45E8CBA2FEB11E900CBB7BA /* Frameworks */,
+				C45E8CBB2FEB11E900CBB7BA /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C45E8CBF2FEB11E900CBB7BA /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				C45E8CC02FEB11E900CBB7BA /* SwiftBoosterMiniAppTests */,
+			);
+			name = SwiftBoosterMiniAppTests;
+			packageProductDependencies = (
+			);
+			productName = SwiftBoosterMiniAppTests;
+			productReference = C45E8CBD2FEB11E900CBB7BA /* SwiftBoosterMiniAppTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		C45E8CC62FEB11E900CBB7BA /* SwiftBoosterMiniAppUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = C45E8CD72FEB11E900CBB7BA /* Build configuration list for PBXNativeTarget "SwiftBoosterMiniAppUITests" */;
+			buildPhases = (
+				C45E8CC32FEB11E900CBB7BA /* Sources */,
+				C45E8CC42FEB11E900CBB7BA /* Frameworks */,
+				C45E8CC52FEB11E900CBB7BA /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				C45E8CC92FEB11E900CBB7BA /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				C45E8CCA2FEB11E900CBB7BA /* SwiftBoosterMiniAppUITests */,
+			);
+			name = SwiftBoosterMiniAppUITests;
+			packageProductDependencies = (
+			);
+			productName = SwiftBoosterMiniAppUITests;
+			productReference = C45E8CC72FEB11E900CBB7BA /* SwiftBoosterMiniAppUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		C45E8CA82FEB11E700CBB7BA /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 2620;
+				LastUpgradeCheck = 2620;
+				TargetAttributes = {
+					C45E8CAF2FEB11E800CBB7BA = {
+						CreatedOnToolsVersion = 26.2;
+					};
+					C45E8CBC2FEB11E900CBB7BA = {
+						CreatedOnToolsVersion = 26.2;
+						TestTargetID = C45E8CAF2FEB11E800CBB7BA;
+					};
+					C45E8CC62FEB11E900CBB7BA = {
+						CreatedOnToolsVersion = 26.2;
+						TestTargetID = C45E8CAF2FEB11E800CBB7BA;
+					};
+				};
+			};
+			buildConfigurationList = C45E8CAB2FEB11E700CBB7BA /* Build configuration list for PBXProject "SwiftBoosterMiniApp" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = C45E8CA72FEB11E700CBB7BA;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				C48AE5072FF07F4300A6CD47 /* XCRemoteSwiftPackageReference "SwiftBoosterUI" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = C45E8CB12FEB11E800CBB7BA /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				C45E8CAF2FEB11E800CBB7BA /* SwiftBoosterMiniApp */,
+				C45E8CBC2FEB11E900CBB7BA /* SwiftBoosterMiniAppTests */,
+				C45E8CC62FEB11E900CBB7BA /* SwiftBoosterMiniAppUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		C45E8CAE2FEB11E800CBB7BA /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C45E8CBB2FEB11E900CBB7BA /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C45E8CC52FEB11E900CBB7BA /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		C45E8CAC2FEB11E800CBB7BA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C45E8CB92FEB11E900CBB7BA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C45E8CC32FEB11E900CBB7BA /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		C45E8CBF2FEB11E900CBB7BA /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C45E8CAF2FEB11E800CBB7BA /* SwiftBoosterMiniApp */;
+			targetProxy = C45E8CBE2FEB11E900CBB7BA /* PBXContainerItemProxy */;
+		};
+		C45E8CC92FEB11E900CBB7BA /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = C45E8CAF2FEB11E800CBB7BA /* SwiftBoosterMiniApp */;
+			targetProxy = C45E8CC82FEB11E900CBB7BA /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		C45E8CCF2FEB11E900CBB7BA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				DEVELOPMENT_TEAM = 8SD32GBQB8;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		C45E8CD02FEB11E900CBB7BA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				DEVELOPMENT_TEAM = 8SD32GBQB8;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		C45E8CD22FEB11E900CBB7BA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 8SD32GBQB8;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = SwiftBoosterMiniApp/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = badrqaba.SwiftBoosterMiniApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		C45E8CD32FEB11E900CBB7BA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 8SD32GBQB8;
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = SwiftBoosterMiniApp/Info.plist;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = badrqaba.SwiftBoosterMiniApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SUPPORTS_MACCATALYST = NO;
+				SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SUPPORTS_XR_DESIGNED_FOR_IPHONE_IPAD = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_DEFAULT_ACTOR_ISOLATION = MainActor;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		C45E8CD52FEB11E900CBB7BA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 8SD32GBQB8;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = badrqaba.SwiftBoosterMiniAppTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SwiftBoosterMiniApp.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/SwiftBoosterMiniApp";
+			};
+			name = Debug;
+		};
+		C45E8CD62FEB11E900CBB7BA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 8SD32GBQB8;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.2;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = badrqaba.SwiftBoosterMiniAppTests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/SwiftBoosterMiniApp.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/SwiftBoosterMiniApp";
+			};
+			name = Release;
+		};
+		C45E8CD82FEB11E900CBB7BA /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 8SD32GBQB8;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = badrqaba.SwiftBoosterMiniAppUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = SwiftBoosterMiniApp;
+			};
+			name = Debug;
+		};
+		C45E8CD92FEB11E900CBB7BA /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = 8SD32GBQB8;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = badrqaba.SwiftBoosterMiniAppUITests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				STRING_CATALOG_GENERATE_SYMBOLS = NO;
+				SWIFT_APPROACHABLE_CONCURRENCY = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_UPCOMING_FEATURE_MEMBER_IMPORT_VISIBILITY = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = SwiftBoosterMiniApp;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		C45E8CAB2FEB11E700CBB7BA /* Build configuration list for PBXProject "SwiftBoosterMiniApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C45E8CCF2FEB11E900CBB7BA /* Debug */,
+				C45E8CD02FEB11E900CBB7BA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C45E8CD12FEB11E900CBB7BA /* Build configuration list for PBXNativeTarget "SwiftBoosterMiniApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C45E8CD22FEB11E900CBB7BA /* Debug */,
+				C45E8CD32FEB11E900CBB7BA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C45E8CD42FEB11E900CBB7BA /* Build configuration list for PBXNativeTarget "SwiftBoosterMiniAppTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C45E8CD52FEB11E900CBB7BA /* Debug */,
+				C45E8CD62FEB11E900CBB7BA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C45E8CD72FEB11E900CBB7BA /* Build configuration list for PBXNativeTarget "SwiftBoosterMiniAppUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C45E8CD82FEB11E900CBB7BA /* Debug */,
+				C45E8CD92FEB11E900CBB7BA /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		C48AE5072FF07F4300A6CD47 /* XCRemoteSwiftPackageReference "SwiftBoosterUI" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/qababadr/SwiftBoosterUI.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.0.1;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		C477480A30055699001FC96D /* CoreApp */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = CoreApp;
+		};
+		C477480C30055699001FC96D /* CoreUI */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = CoreUI;
+		};
+		C477480E30055699001FC96D /* VisitationFeature */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = VisitationFeature;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = C45E8CA82FEB11E700CBB7BA /* Project object */;
+}

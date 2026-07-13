@@ -1,0 +1,33 @@
+{
+  "originHash" : "94ed2577b06a6d0287b18d056d65f5eff12eb910dd1685d1bda8bb21bb6d4d84",
+  "pins" : [
+    {
+      "identity" : "swift-syntax",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/swiftlang/swift-syntax.git",
+      "state" : {
+        "revision" : "4799286537280063c85a32f09884cfbca301b1a1",
+        "version" : "602.0.0"
+      }
+    },
+    {
+      "identity" : "swiftbooster",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/qababadr/SwiftBooster.git",
+      "state" : {
+        "revision" : "5f5fb59b0faee579fda82a122687602b471ffc48",
+        "version" : "1.0.4"
+      }
+    },
+    {
+      "identity" : "swinject",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/Swinject/Swinject.git",
+      "state" : {
+        "revision" : "b685b549fe4d8ae265fc7a2f27d0789720425d69",
+        "version" : "2.10.0"
+      }
+    }
+  ],
+  "version" : 3
+}
